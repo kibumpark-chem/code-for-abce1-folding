@@ -1,0 +1,20 @@
+1. models
+  PASS  models/ equal demo/expected/model_checksums.txt
+2. short MD runs (CPU)
+  PASS  starting rows equal demo/expected/md_step0.csv
+  PASS  all three runs reached 20000 steps
+3. strand analysis of two of the paper's trajectories
+        pab seed 4023: end state N, native (stop rule) at 360 tau, time half zipped before N 10 tau
+        sce seed 4016: end state half, native (stop rule) not reached in 40000 tau, time half zipped before N 19210 tau
+  PASS  per-frame tables and per-run results equal the shipped ones
+4. the analysis rerun from the shipped per-frame tables
+  PASS  12 of 12 regenerated tables equal the shipped ones
+        folded / 30 runs:
+          Rli1    no hold 19/30  hold 30/30  timed 26/30  a10 hold 23/30
+          PaABCE1 no hold 30/30  hold 27/30  timed 28/30  a10 hold 30/30
+5. the numbers quoted in the text, from the regenerated tables
+  PASS  printout equals demo/expected/paper_numbers.txt
+  PASS  paper_numbers.json equals the shipped results/paper_numbers.json
+        no hold, folded: Rli1 19/30  PaABCE1 30/30 | log-rank P = 1.3 × 10^{-4} | medians 5055.0 1420.0 τ
+        λ0 log-rank P: 0.11964691777798023
+demo: 7 passed, 0 failed, 50 s

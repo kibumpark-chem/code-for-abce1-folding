@@ -1,0 +1,19 @@
+system,model,state,frames,kind_pair,res_i,res_j,share
+sce,H100,half,4596,β7–β10 register,105,274,0.00609225
+sce,H100,half,4596,β7–β10 register,105,275,0.00718016
+sce,H100,half,4596,β7–β10 register,106,275,0.0119669
+sce,H100,half,4596,β7–β10 register,107,276,0.825283
+sce,H100,half,4596,β7–β10 register,107,277,0.754569
+sce,H100,half,4596,β7–β10 register,108,277,0.991297
+sce,H100,half,4596,non-native,106,284,0.697563
+sce,H100,half,4596,non-native,105,291,0.400566
+sce,H100,half,4596,non-native,275,290,0.444517
+sce,H100,N,932,β7–β10 register,105,274,0.957082
+sce,H100,N,932,β7–β10 register,105,275,0.980687
+sce,H100,N,932,β7–β10 register,106,275,1
+sce,H100,N,932,β7–β10 register,107,276,0.995708
+sce,H100,N,932,β7–β10 register,107,277,0.954936
+sce,H100,N,932,β7–β10 register,108,277,0.986052
+sce,H100,N,932,non-native,106,284,0
+sce,H100,N,932,non-native,105,291,0
+sce,H100,N,932,non-native,275,290,0.0450644

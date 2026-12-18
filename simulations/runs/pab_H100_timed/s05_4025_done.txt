@@ -1,0 +1,1 @@
+step 12280000 time_tau 6140.0 stop 'native state for 100 reports' steps_per_s 6545 released at step 1360000 (hold-max)

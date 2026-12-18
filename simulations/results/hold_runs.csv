@@ -1,0 +1,181 @@
+run,cond,system,key,folded,t,route,t_Xn_half_before_N,t_X_before_N,end_state,hold,t_release,release,b7b10_formations_in_hold,state_at_release,b7b10_at_release,formed_at_release,t_release_to_N_stop,t_Xn_half_after_release,t_X_after_release,no_hold_folded,no_hold_t
+runs/pab_H100_hold/s01_4001,hold,pab,s01_4001,True,2380.0,b10 first,0.0,20.0,core,282-300,1510.0,b7-b10 formed,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,870.0,0.0,0.0,True,9545.0
+runs/pab_H100_hold/s01_4011,hold,pab,s01_4011,True,1360.0,b10 first,0.0,20.0,N,282-300,1285.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,75.0,0.0,0.0,True,1145.0
+runs/pab_H100_hold/s01_4021,hold,pab,s01_4021,True,1105.0,b10 first,0.0,20.0,N,282-300,1050.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,55.0,0.0,0.0,True,640.0
+runs/pab_H100_hold/s02_4002,hold,pab,s02_4002,False,40000.0,b10 first,10.0,34070.0,X,282-300,1780.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,,10.0,34070.0,True,1935.0
+runs/pab_H100_hold/s02_4012,hold,pab,s02_4012,True,1580.0,b10 first,0.0,0.0,N,282-300,1505.0,b7-b10 formed,23.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10,75.0,0.0,0.0,True,3420.0
+runs/pab_H100_hold/s02_4022,hold,pab,s02_4022,True,885.0,b10 first,20.0,40.0,N,282-300,715.0,b7-b10 formed,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,170.0,20.0,30.0,True,1310.0
+runs/pab_H100_hold/s03_4003,hold,pab,s03_4003,True,715.0,b10 first,0.0,10.0,N,282-300,610.0,b7-b10 formed,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,105.0,0.0,0.0,True,1420.0
+runs/pab_H100_hold/s03_4013,hold,pab,s03_4013,True,2160.0,b10 first,0.0,10.0,N,282-300,2095.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,65.0,0.0,0.0,True,1920.0
+runs/pab_H100_hold/s03_4023,hold,pab,s03_4023,True,1100.0,b10 first,0.0,20.0,N,282-300,1020.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,80.0,0.0,0.0,True,360.0
+runs/pab_H100_hold/s04_4004,hold,pab,s04_4004,True,29755.0,b10 first,0.0,20.0,core,282-300,1365.0,b7-b10 formed,4.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,28390.0,0.0,0.0,True,1865.0
+runs/pab_H100_hold/s04_4014,hold,pab,s04_4014,True,1630.0,b10 first,0.0,30.0,N,282-300,1590.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,40.0,0.0,0.0,True,665.0
+runs/pab_H100_hold/s04_4024,hold,pab,s04_4024,False,40000.0,b10 first,0.0,31460.0,X,282-300,4635.0,b7-b10 formed,7.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,,0.0,31440.0,True,885.0
+runs/pab_H100_hold/s05_4005,hold,pab,s05_4005,True,2605.0,b10 first,0.0,20.0,N,282-300,2550.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b7-b10 b9-b10,55.0,0.0,0.0,True,4915.0
+runs/pab_H100_hold/s05_4015,hold,pab,s05_4015,True,1035.0,b10 first,0.0,20.0,N,282-300,965.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,70.0,0.0,0.0,True,610.0
+runs/pab_H100_hold/s05_4025,hold,pab,s05_4025,True,1065.0,b10 first,0.0,10.0,N,282-300,1015.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,50.0,0.0,0.0,True,21470.0
+runs/pab_H100_hold/s06_4006,hold,pab,s06_4006,True,2845.0,b10 first,0.0,0.0,N,282-300,2710.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10,135.0,0.0,0.0,True,8370.0
+runs/pab_H100_hold/s06_4016,hold,pab,s06_4016,False,40000.0,b10 first,37750.0,90.0,Xn,282-300,1585.0,b7-b10 formed,4.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,,37750.0,60.0,True,880.0
+runs/pab_H100_hold/s06_4026,hold,pab,s06_4026,True,690.0,b10 first,0.0,20.0,N,282-300,680.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,10.0,0.0,0.0,True,1865.0
+runs/pab_H100_hold/s07_4007,hold,pab,s07_4007,True,2475.0,b10 first,0.0,10.0,N,282-300,2445.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,30.0,0.0,0.0,True,915.0
+runs/pab_H100_hold/s07_4017,hold,pab,s07_4017,True,1370.0,b10 first,10.0,10.0,N,282-300,955.0,b7-b10 formed,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,415.0,10.0,0.0,True,540.0
+runs/pab_H100_hold/s07_4027,hold,pab,s07_4027,True,1990.0,b10 first,0.0,0.0,N,282-300,1960.0,b7-b10 formed,2.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,30.0,0.0,0.0,True,715.0
+runs/pab_H100_hold/s08_4008,hold,pab,s08_4008,True,865.0,b10 first,0.0,10.0,N,282-300,780.0,b7-b10 formed,4.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,85.0,0.0,0.0,True,875.0
+runs/pab_H100_hold/s08_4018,hold,pab,s08_4018,True,2665.0,b10 first,0.0,0.0,core,282-300,1110.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10,1555.0,0.0,0.0,True,790.0
+runs/pab_H100_hold/s08_4028,hold,pab,s08_4028,True,750.0,b10 first,0.0,0.0,N,282-300,705.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,45.0,0.0,0.0,True,7420.0
+runs/pab_H100_hold/s09_4009,hold,pab,s09_4009,True,1835.0,b10 first,0.0,0.0,N,282-300,1830.0,b7-b10 formed,7.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,5.0,0.0,0.0,True,2350.0
+runs/pab_H100_hold/s09_4019,hold,pab,s09_4019,True,7690.0,b10 first,0.0,20.0,core,282-300,3000.0,b7-b10 formed,2.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,4690.0,0.0,0.0,True,4165.0
+runs/pab_H100_hold/s09_4029,hold,pab,s09_4029,True,1030.0,b10 first,0.0,10.0,N,282-300,975.0,b7-b10 formed,1.0,b7b10,True,b7-b10 b9-b10 b8-b9,55.0,0.0,0.0,True,2420.0
+runs/pab_H100_hold/s10_4010,hold,pab,s10_4010,True,340.0,b10 first,0.0,0.0,N,282-300,270.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10,70.0,0.0,0.0,True,1245.0
+runs/pab_H100_hold/s10_4020,hold,pab,s10_4020,True,1495.0,b10 first,0.0,20.0,N,282-300,1410.0,b7-b10 formed,7.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,85.0,0.0,0.0,True,515.0
+runs/pab_H100_hold/s10_4030,hold,pab,s10_4030,True,8795.0,b10 first,10.0,0.0,N,282-300,865.0,b7-b10 formed,5.0,b7b10,True,b7-b10 b9-b10 b8-b9,7930.0,10.0,0.0,True,3115.0
+runs/pab_H100_holdA10/s01_4001,a10 hold,pab,s01_4001,True,8920.0,b11 first,10.0,1790.0,N,194-212,8920.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,0.0,0.0,0.0,True,9545.0
+runs/pab_H100_holdA10/s01_4011,a10 hold,pab,s01_4011,True,4020.0,b11 first,240.0,370.0,N,194-212,4020.0,b7-b10 formed,2.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,0.0,0.0,0.0,True,1145.0
+runs/pab_H100_holdA10/s01_4021,a10 hold,pab,s01_4021,True,10740.0,b11 first,50.0,1870.0,N,194-212,10000.0,hold-max,0.0,X,False,b5-b6 b11-b12 b9-b10,740.0,50.0,110.0,True,640.0
+runs/pab_H100_holdA10/s02_4002,a10 hold,pab,s02_4002,True,6905.0,b10 first,60.0,1060.0,N,194-212,6470.0,b7-b10 formed,1.0,b7b10,True,b6-b12 b11-b12 b7-b10 b9-b10,435.0,30.0,10.0,True,1935.0
+runs/pab_H100_holdA10/s02_4012,a10 hold,pab,s02_4012,True,1480.0,b10 first,50.0,170.0,N,194-212,485.0,b7-b10 formed,1.0,b7b10,True,b6-b12 b11-b12 b7-b10 b9-b10,995.0,50.0,90.0,True,3420.0
+runs/pab_H100_holdA10/s02_4022,a10 hold,pab,s02_4022,True,11660.0,neither,0.0,220.0,core,194-212,1775.0,b7-b10 formed,1.0,core,True,b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,9885.0,0.0,0.0,True,1310.0
+runs/pab_H100_holdA10/s03_4003,a10 hold,pab,s03_4003,True,625.0,b11 first,10.0,50.0,N,194-212,625.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,0.0,0.0,0.0,True,1420.0
+runs/pab_H100_holdA10/s03_4013,a10 hold,pab,s03_4013,True,6380.0,b10 first,30.0,910.0,N,194-212,3985.0,b7-b10 formed,2.0,b7b10,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,2395.0,10.0,0.0,True,1920.0
+runs/pab_H100_holdA10/s03_4023,a10 hold,pab,s03_4023,True,925.0,b11 first,70.0,190.0,N,194-212,925.0,b7-b10 formed,3.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,0.0,0.0,0.0,True,360.0
+runs/pab_H100_holdA10/s04_4004,a10 hold,pab,s04_4004,True,10625.0,b10 first,0.0,2020.0,N,194-212,10000.0,hold-max,0.0,C,False,b9-b10,625.0,0.0,40.0,True,1865.0
+runs/pab_H100_holdA10/s04_4014,a10 hold,pab,s04_4014,True,10760.0,b11 first,20.0,1260.0,N,194-212,10000.0,hold-max,0.0,U,False,b11-b12,760.0,0.0,170.0,True,665.0
+runs/pab_H100_holdA10/s04_4024,a10 hold,pab,s04_4024,True,2000.0,b11 first,20.0,480.0,N,194-212,1730.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,270.0,0.0,0.0,True,885.0
+runs/pab_H100_holdA10/s05_4005,a10 hold,pab,s05_4005,True,4580.0,b10 first,0.0,670.0,N,194-212,4580.0,b7-b10 formed,2.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,0.0,0.0,0.0,True,4915.0
+runs/pab_H100_holdA10/s05_4015,a10 hold,pab,s05_4015,True,3790.0,b10 first,20.0,500.0,N,194-212,3705.0,b7-b10 formed,5.0,X,True,b5-b6 b7-b11 b7-b10 b9-b10,85.0,0.0,30.0,True,610.0
+runs/pab_H100_holdA10/s05_4025,a10 hold,pab,s05_4025,True,2025.0,b10 first,0.0,300.0,N,194-212,2025.0,b7-b10 formed,2.0,core,True,b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,0.0,0.0,0.0,True,21470.0
+runs/pab_H100_holdA10/s06_4006,a10 hold,pab,s06_4006,True,3490.0,b11 first,140.0,530.0,N,194-212,3490.0,b7-b10 formed,11.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,0.0,0.0,0.0,True,8370.0
+runs/pab_H100_holdA10/s06_4016,a10 hold,pab,s06_4016,True,1950.0,b10 first,0.0,510.0,N,194-212,1950.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10,0.0,0.0,0.0,True,880.0
+runs/pab_H100_holdA10/s06_4026,a10 hold,pab,s06_4026,True,9270.0,b11 first,20.0,1510.0,N,194-212,9010.0,b7-b10 formed,3.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,260.0,0.0,0.0,True,1865.0
+runs/pab_H100_holdA10/s07_4007,a10 hold,pab,s07_4007,True,11205.0,b11 first,20.0,1410.0,N,194-212,9685.0,b7-b10 formed,2.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,1520.0,0.0,0.0,True,915.0
+runs/pab_H100_holdA10/s07_4017,a10 hold,pab,s07_4017,True,5760.0,b10 first,0.0,320.0,N,194-212,1385.0,b7-b10 formed,1.0,core,True,b11-b12 b7-b11 b7-b10 b9-b10,4375.0,0.0,0.0,True,540.0
+runs/pab_H100_holdA10/s07_4027,a10 hold,pab,s07_4027,True,1365.0,b11 first,140.0,150.0,N,194-212,1365.0,b7-b10 formed,5.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,0.0,0.0,0.0,True,715.0
+runs/pab_H100_holdA10/s08_4008,a10 hold,pab,s08_4008,True,5375.0,b11 first,70.0,810.0,N,194-212,4540.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b11 b7-b10 b9-b10,835.0,20.0,0.0,True,875.0
+runs/pab_H100_holdA10/s08_4018,a10 hold,pab,s08_4018,True,9870.0,b10 first,0.0,1830.0,N,194-212,9845.0,b7-b10 formed,1.0,b7b10,True,b7-b10 b9-b10,25.0,0.0,0.0,True,790.0
+runs/pab_H100_holdA10/s08_4028,a10 hold,pab,s08_4028,True,3675.0,b11 first,20.0,500.0,N,194-212,3670.0,b7-b10 formed,1.0,core,True,b7-b11 b7-b10 b9-b10 b8-b9,5.0,0.0,0.0,True,7420.0
+runs/pab_H100_holdA10/s09_4009,a10 hold,pab,s09_4009,True,10115.0,b11 first,230.0,1560.0,N,194-212,10000.0,hold-max,3.0,b7b11,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,115.0,0.0,0.0,True,2350.0
+runs/pab_H100_holdA10/s09_4019,a10 hold,pab,s09_4019,True,9420.0,b10 first,10.0,1400.0,N,194-212,8210.0,b7-b10 formed,6.0,core,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,1210.0,0.0,0.0,True,4165.0
+runs/pab_H100_holdA10/s09_4029,a10 hold,pab,s09_4029,True,2815.0,b11 first,80.0,60.0,N,194-212,1715.0,b7-b10 formed,5.0,b7b10,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,1100.0,0.0,0.0,True,2420.0
+runs/pab_H100_holdA10/s10_4010,a10 hold,pab,s10_4010,True,1800.0,b11 first,210.0,290.0,N,194-212,1800.0,b7-b10 formed,4.0,C,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,0.0,0.0,0.0,True,1245.0
+runs/pab_H100_holdA10/s10_4020,a10 hold,pab,s10_4020,True,10500.0,neither,0.0,1780.0,N,194-212,10000.0,hold-max,0.0,C,False,b11-b12 b9-b10,500.0,0.0,170.0,True,515.0
+runs/pab_H100_holdA10/s10_4030,a10 hold,pab,s10_4030,True,1070.0,b10 first,0.0,160.0,N,194-212,580.0,b7-b10 formed,1.0,X,True,b6-b12 b11-b12 b7-b10 b9-b10,490.0,0.0,30.0,True,3115.0
+runs/pab_H100_timed/s01_4001,timed,pab,s01_4001,True,1870.0,b10 first,0.0,20.0,N,282-300,1780.0,hold-max,9.0,C,False,b9-b10 b8-b9,90.0,0.0,0.0,True,9545.0
+runs/pab_H100_timed/s01_4011,timed,pab,s01_4011,True,1520.0,b10 first,0.0,20.0,N,282-300,1505.0,hold-max,1.0,core,True,b5-b6 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,15.0,0.0,0.0,True,1145.0
+runs/pab_H100_timed/s01_4021,timed,pab,s01_4021,True,17545.0,b11 first,20.0,130.0,core,282-300,715.0,hold-max,0.0,C,False,b5-b6 b9-b10,16830.0,20.0,130.0,True,640.0
+runs/pab_H100_timed/s02_4002,timed,pab,s02_4002,True,27365.0,b11 first,750.0,550.0,core,282-300,610.0,hold-max,0.0,C,False,b5-b6 b11-b12 b9-b10,26755.0,750.0,550.0,True,1935.0
+runs/pab_H100_timed/s02_4012,timed,pab,s02_4012,True,2180.0,b10 first,0.0,10.0,N,282-300,2095.0,hold-max,2.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,85.0,0.0,0.0,True,3420.0
+runs/pab_H100_timed/s02_4022,timed,pab,s02_4022,True,12265.0,b10 first,0.0,10.0,b7b10,282-300,1020.0,hold-max,5.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,11245.0,0.0,10.0,True,1310.0
+runs/pab_H100_timed/s03_4003,timed,pab,s03_4003,True,2760.0,b10 first,0.0,380.0,N,282-300,1365.0,hold-max,0.0,C,False,b5-b6 b11-b12 b9-b10 b8-b9,1395.0,0.0,380.0,True,1420.0
+runs/pab_H100_timed/s03_4013,timed,pab,s03_4013,True,1590.0,b10 first,0.0,10.0,b7b10,282-300,1590.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,0.0,0.0,0.0,True,1920.0
+runs/pab_H100_timed/s03_4023,timed,pab,s03_4023,True,8185.0,b10 first,0.0,60.0,core,282-300,4635.0,hold-max,3.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,3550.0,0.0,0.0,True,360.0
+runs/pab_H100_timed/s04_4004,timed,pab,s04_4004,True,2565.0,b10 first,0.0,0.0,b7b10,282-300,2550.0,hold-max,3.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,15.0,0.0,0.0,True,1865.0
+runs/pab_H100_timed/s04_4014,timed,pab,s04_4014,True,12235.0,b10 first,150.0,170.0,core,282-300,965.0,hold-max,5.0,C,False,b9-b10 b8-b9,11270.0,150.0,140.0,True,665.0
+runs/pab_H100_timed/s04_4024,timed,pab,s04_4024,False,40000.0,b10 first,90.0,320.0,N,282-300,1015.0,hold-max,0.0,U,False,b5-b6,,90.0,290.0,True,885.0
+runs/pab_H100_timed/s05_4005,timed,pab,s05_4005,True,2725.0,b10 first,0.0,30.0,b7b10,282-300,2710.0,hold-max,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,15.0,0.0,0.0,True,4915.0
+runs/pab_H100_timed/s05_4015,timed,pab,s05_4015,True,1605.0,b10 first,0.0,10.0,b7b10,282-300,1585.0,hold-max,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,20.0,0.0,0.0,True,610.0
+runs/pab_H100_timed/s05_4025,timed,pab,s05_4025,True,5640.0,b10 first,0.0,0.0,core,282-300,680.0,hold-max,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,4960.0,0.0,0.0,True,21470.0
+runs/pab_H100_timed/s06_4006,timed,pab,s06_4006,True,2475.0,b10 first,0.0,0.0,N,282-300,2445.0,hold-max,9.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,30.0,0.0,0.0,True,8370.0
+runs/pab_H100_timed/s06_4016,timed,pab,s06_4016,True,960.0,b10 first,0.0,0.0,b7b10,282-300,955.0,hold-max,2.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,5.0,0.0,0.0,True,880.0
+runs/pab_H100_timed/s06_4026,timed,pab,s06_4026,True,2080.0,b10 first,0.0,0.0,N,282-300,1960.0,hold-max,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,120.0,0.0,0.0,True,1865.0
+runs/pab_H100_timed/s07_4007,timed,pab,s07_4007,True,890.0,b10 first,10.0,10.0,N,282-300,780.0,hold-max,4.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,110.0,10.0,10.0,True,915.0
+runs/pab_H100_timed/s07_4017,timed,pab,s07_4017,True,1765.0,b10 first,0.0,220.0,N,282-300,1110.0,hold-max,0.0,C,False,b11-b12 b9-b10,655.0,0.0,210.0,True,540.0
+runs/pab_H100_timed/s07_4027,timed,pab,s07_4027,True,2850.0,b11 first,50.0,50.0,N,282-300,705.0,hold-max,0.0,U,False,b11-b12,2145.0,50.0,50.0,True,715.0
+runs/pab_H100_timed/s08_4008,timed,pab,s08_4008,True,1915.0,b10 first,0.0,0.0,N,282-300,1830.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,85.0,0.0,0.0,True,875.0
+runs/pab_H100_timed/s08_4018,timed,pab,s08_4018,True,5215.0,b11 first,280.0,10.0,N,282-300,3000.0,hold-max,1.0,C,False,b11-b12 b9-b10 b8-b9,2215.0,280.0,0.0,True,790.0
+runs/pab_H100_timed/s08_4028,timed,pab,s08_4028,True,2570.0,b11 first,0.0,520.0,N,282-300,975.0,hold-max,0.0,U,False,b5-b6 b11-b12,1595.0,0.0,490.0,True,7420.0
+runs/pab_H100_timed/s09_4009,timed,pab,s09_4009,True,465.0,neither,0.0,60.0,N,282-300,270.0,hold-max,0.0,C,False,b11-b12 b9-b10,195.0,0.0,60.0,True,2350.0
+runs/pab_H100_timed/s09_4019,timed,pab,s09_4019,True,3185.0,b11 first,40.0,70.0,N,282-300,1410.0,hold-max,0.0,C,False,b11-b12 b9-b10,1775.0,40.0,70.0,True,4165.0
+runs/pab_H100_timed/s09_4029,timed,pab,s09_4029,True,5590.0,b11 first,100.0,390.0,N,282-300,865.0,hold-max,0.0,C,False,b11-b12 b9-b10,4725.0,100.0,390.0,True,2420.0
+runs/pab_H100_timed/s10_4010,timed,pab,s10_4010,True,6590.0,b10 first,0.0,10.0,core,282-300,1510.0,hold-max,3.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,5080.0,0.0,0.0,True,1245.0
+runs/pab_H100_timed/s10_4020,timed,pab,s10_4020,True,1300.0,b10 first,0.0,60.0,N,282-300,1285.0,hold-max,3.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,15.0,0.0,0.0,True,515.0
+runs/pab_H100_timed/s10_4030,timed,pab,s10_4030,False,40000.0,b10 first,30690.0,2030.0,core,282-300,1050.0,hold-max,19.0,C,False,b9-b10,,30690.0,2030.0,True,3115.0
+runs/sce_H100_hold/s01_4001,hold,sce,s01_4001,True,1885.0,b10 first,0.0,20.0,N,289-307,1020.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,865.0,0.0,0.0,True,1150.0
+runs/sce_H100_hold/s01_4011,hold,sce,s01_4011,True,825.0,b10 first,0.0,0.0,N,289-307,525.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,300.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s01_4021,hold,sce,s01_4021,True,2465.0,b10 first,0.0,10.0,N,289-307,2265.0,b7-b10 formed,6.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,200.0,0.0,0.0,True,1570.0
+runs/sce_H100_hold/s02_4002,hold,sce,s02_4002,True,3645.0,b10 first,0.0,30.0,N,289-307,3625.0,b7-b10 formed,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,20.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s02_4012,hold,sce,s02_4012,True,1935.0,b10 first,0.0,30.0,N,289-307,1750.0,b7-b10 formed,6.0,b7b10,True,b11-b12 b7-b10 b9-b10,185.0,0.0,0.0,True,1405.0
+runs/sce_H100_hold/s02_4022,hold,sce,s02_4022,True,3645.0,b10 first,10.0,0.0,N,289-307,2605.0,b7-b10 formed,3.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,1040.0,10.0,0.0,False,40000.0
+runs/sce_H100_hold/s03_4003,hold,sce,s03_4003,True,2765.0,b10 first,0.0,10.0,N,289-307,2700.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,65.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s03_4013,hold,sce,s03_4013,True,875.0,b10 first,0.0,0.0,N,289-307,815.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,60.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s03_4023,hold,sce,s03_4023,True,725.0,b10 first,0.0,0.0,N,289-307,535.0,b7-b10 formed,2.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,190.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s04_4004,hold,sce,s04_4004,True,2615.0,b10 first,0.0,100.0,N,289-307,2585.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,30.0,0.0,0.0,True,960.0
+runs/sce_H100_hold/s04_4014,hold,sce,s04_4014,True,2080.0,b10 first,0.0,0.0,N,289-307,700.0,b7-b10 formed,1.0,b7b10,True,b7-b10 b9-b10 b8-b9,1380.0,0.0,0.0,True,2565.0
+runs/sce_H100_hold/s04_4024,hold,sce,s04_4024,True,1625.0,b10 first,0.0,20.0,N,289-307,1330.0,b7-b10 formed,4.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,295.0,0.0,0.0,True,2705.0
+runs/sce_H100_hold/s05_4005,hold,sce,s05_4005,True,1345.0,b10 first,0.0,0.0,N,289-307,895.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,450.0,0.0,0.0,True,1155.0
+runs/sce_H100_hold/s05_4015,hold,sce,s05_4015,True,1355.0,b10 first,0.0,0.0,N,289-307,1135.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,220.0,0.0,0.0,True,1080.0
+runs/sce_H100_hold/s05_4025,hold,sce,s05_4025,True,825.0,b10 first,0.0,20.0,N,289-307,795.0,b7-b10 formed,5.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,30.0,0.0,0.0,True,1720.0
+runs/sce_H100_hold/s06_4006,hold,sce,s06_4006,True,1245.0,b10 first,0.0,10.0,N,289-307,1040.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,205.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s06_4016,hold,sce,s06_4016,True,2400.0,b10 first,0.0,20.0,N,289-307,1580.0,b7-b10 formed,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,820.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s06_4026,hold,sce,s06_4026,True,2415.0,b10 first,0.0,20.0,N,289-307,1065.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,1350.0,0.0,0.0,True,1590.0
+runs/sce_H100_hold/s07_4007,hold,sce,s07_4007,True,1905.0,b10 first,0.0,30.0,N,289-307,1900.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,5.0,0.0,0.0,True,9985.0
+runs/sce_H100_hold/s07_4017,hold,sce,s07_4017,True,1610.0,b10 first,0.0,20.0,N,289-307,1470.0,b7-b10 formed,2.0,b7b10,True,b7-b10 b9-b10 b8-b9,140.0,0.0,0.0,True,8645.0
+runs/sce_H100_hold/s07_4027,hold,sce,s07_4027,True,580.0,b10 first,0.0,10.0,N,289-307,540.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,40.0,0.0,0.0,True,2150.0
+runs/sce_H100_hold/s08_4008,hold,sce,s08_4008,True,2305.0,b10 first,0.0,80.0,N,289-307,2280.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,25.0,0.0,0.0,True,1485.0
+runs/sce_H100_hold/s08_4018,hold,sce,s08_4018,True,3090.0,b10 first,0.0,40.0,N,289-307,2275.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,815.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s08_4028,hold,sce,s08_4028,True,1720.0,b10 first,0.0,30.0,N,289-307,1640.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,80.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s09_4009,hold,sce,s09_4009,True,1200.0,b10 first,0.0,0.0,N,289-307,345.0,b7-b10 formed,3.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,855.0,0.0,0.0,True,5055.0
+runs/sce_H100_hold/s09_4019,hold,sce,s09_4019,True,2725.0,b10 first,0.0,10.0,N,289-307,2715.0,b7-b10 formed,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,10.0,0.0,0.0,True,5100.0
+runs/sce_H100_hold/s09_4029,hold,sce,s09_4029,True,2210.0,b10 first,0.0,10.0,N,289-307,1670.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,540.0,0.0,0.0,True,1190.0
+runs/sce_H100_hold/s10_4010,hold,sce,s10_4010,True,925.0,b10 first,0.0,0.0,N,289-307,835.0,b7-b10 formed,2.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,90.0,0.0,0.0,True,510.0
+runs/sce_H100_hold/s10_4020,hold,sce,s10_4020,True,1600.0,b10 first,0.0,0.0,N,289-307,1535.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,65.0,0.0,0.0,False,40000.0
+runs/sce_H100_hold/s10_4030,hold,sce,s10_4030,True,950.0,b10 first,0.0,10.0,N,289-307,735.0,b7-b10 formed,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,215.0,0.0,0.0,True,3890.0
+runs/sce_H100_holdA10/s01_4001,a10 hold,sce,s01_4001,True,7180.0,b10 first,0.0,1110.0,N,204-222,7070.0,b7-b10 formed,2.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,110.0,0.0,0.0,True,1150.0
+runs/sce_H100_holdA10/s01_4011,a10 hold,sce,s01_4011,True,8775.0,b11 first,10.0,1220.0,N,204-222,8440.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,335.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s01_4021,a10 hold,sce,s01_4021,False,40000.0,b10 first,37430.0,160.0,Xn,204-222,2300.0,b7-b10 formed,13.0,b7b10,True,b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,,37220.0,10.0,True,1570.0
+runs/sce_H100_holdA10/s02_4002,a10 hold,sce,s02_4002,False,40000.0,b11 first,39310.0,40.0,Xn,204-222,10000.0,hold-max,4.0,Xn,False,b5-b6 b6-b12 b11-b12 b7-b11 b9-b10 b8-b9,,29750.0,20.0,False,40000.0
+runs/sce_H100_holdA10/s02_4012,a10 hold,sce,s02_4012,True,10365.0,b11 first,130.0,1200.0,N,204-222,10000.0,hold-max,13.0,b7b11,False,b5-b6 b6-b12 b11-b12 b7-b11,365.0,0.0,0.0,True,1405.0
+runs/sce_H100_holdA10/s02_4022,a10 hold,sce,s02_4022,True,820.0,b11 first,0.0,30.0,N,204-222,380.0,b7-b10 formed,1.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,440.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s03_4003,a10 hold,sce,s03_4003,True,3195.0,b11 first,30.0,520.0,N,204-222,3195.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,0.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s03_4013,a10 hold,sce,s03_4013,True,2085.0,b11 first,60.0,100.0,N,204-222,1685.0,b7-b10 formed,7.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10,400.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s03_4023,a10 hold,sce,s03_4023,True,690.0,b11 first,50.0,0.0,N,204-222,400.0,b7-b10 formed,2.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,290.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s04_4004,a10 hold,sce,s04_4004,True,7585.0,b11 first,20.0,1340.0,N,204-222,7585.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,0.0,0.0,0.0,True,960.0
+runs/sce_H100_holdA10/s04_4014,a10 hold,sce,s04_4014,True,7085.0,b11 first,0.0,970.0,N,204-222,6245.0,b7-b10 formed,1.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,840.0,0.0,0.0,True,2565.0
+runs/sce_H100_holdA10/s04_4024,a10 hold,sce,s04_4024,True,820.0,b11 first,20.0,90.0,N,204-222,820.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,0.0,0.0,0.0,True,2705.0
+runs/sce_H100_holdA10/s05_4005,a10 hold,sce,s05_4005,True,1745.0,b11 first,180.0,280.0,N,204-222,1220.0,b7-b10 formed,3.0,b7b10,True,b7-b10,525.0,130.0,0.0,True,1155.0
+runs/sce_H100_holdA10/s05_4015,a10 hold,sce,s05_4015,False,40000.0,b11 first,3090.0,260.0,Xn,204-222,5665.0,b7-b10 formed,18.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,,0.0,0.0,True,1080.0
+runs/sce_H100_holdA10/s05_4025,a10 hold,sce,s05_4025,True,2515.0,b11 first,20.0,300.0,N,204-222,2180.0,b7-b10 formed,4.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,335.0,0.0,0.0,True,1720.0
+runs/sce_H100_holdA10/s06_4006,a10 hold,sce,s06_4006,True,4075.0,b11 first,2230.0,330.0,core,204-222,3195.0,b7-b10 formed,2.0,core,True,b7-b11 b7-b10 b9-b10 b8-b9,880.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s06_4016,a10 hold,sce,s06_4016,True,1420.0,b11 first,30.0,50.0,N,204-222,975.0,b7-b10 formed,2.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10 b8-b9,445.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s06_4026,a10 hold,sce,s06_4026,True,5230.0,b10 first,990.0,250.0,N,204-222,2215.0,b7-b10 formed,9.0,b7b10,True,b5-b6 b6-b12 b11-b12 b7-b10 b9-b10,3015.0,850.0,40.0,True,1590.0
+runs/sce_H100_holdA10/s07_4007,a10 hold,sce,s07_4007,True,8320.0,neither,6850.0,90.0,N,204-222,165.0,b7-b10 formed,1.0,core,True,b11-b12 b7-b11 b7-b10,8155.0,6850.0,80.0,True,9985.0
+runs/sce_H100_holdA10/s07_4017,a10 hold,sce,s07_4017,False,40000.0,b11 first,35140.0,510.0,Xn,204-222,10000.0,hold-max,4.0,Xn,False,b5-b6 b6-b12 b11-b12 b7-b11 b9-b10 b8-b9,,29760.0,10.0,True,8645.0
+runs/sce_H100_holdA10/s07_4027,a10 hold,sce,s07_4027,True,1050.0,b11 first,0.0,90.0,N,204-222,955.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,95.0,0.0,0.0,True,2150.0
+runs/sce_H100_holdA10/s08_4008,a10 hold,sce,s08_4008,True,5510.0,b11 first,0.0,460.0,N,204-222,5235.0,b7-b10 formed,1.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,275.0,0.0,0.0,True,1485.0
+runs/sce_H100_holdA10/s08_4018,a10 hold,sce,s08_4018,True,1135.0,b11 first,0.0,70.0,N,204-222,1105.0,b7-b10 formed,4.0,core,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,30.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s08_4028,a10 hold,sce,s08_4028,False,40000.0,b11 first,100.0,310.0,Xn,204-222,2715.0,b7-b10 formed,14.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s09_4009,a10 hold,sce,s09_4009,False,40000.0,b11 first,37930.0,120.0,half,204-222,10000.0,hold-max,4.0,Xn,False,b5-b6 b6-b12 b11-b12 b7-b11 b9-b10 b8-b9,,29720.0,10.0,True,5055.0
+runs/sce_H100_holdA10/s09_4019,a10 hold,sce,s09_4019,False,40000.0,b11 first,23620.0,830.0,half,204-222,10000.0,hold-max,0.0,half,False,b5-b6 b6-b12 b11-b12 b7-b11 b9-b10 b8-b9,,21610.0,60.0,True,5100.0
+runs/sce_H100_holdA10/s09_4029,a10 hold,sce,s09_4029,True,1775.0,b11 first,70.0,260.0,N,204-222,1620.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10 b9-b10,155.0,0.0,0.0,True,1190.0
+runs/sce_H100_holdA10/s10_4010,a10 hold,sce,s10_4010,True,34355.0,b11 first,60.0,110.0,N,204-222,1290.0,b7-b10 formed,16.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10,33065.0,10.0,0.0,True,510.0
+runs/sce_H100_holdA10/s10_4020,a10 hold,sce,s10_4020,True,640.0,b11 first,0.0,0.0,N,204-222,200.0,b7-b10 formed,1.0,N,True,b5-b6 b6-b12 b11-b12 b7-b11 b7-b10,440.0,0.0,0.0,False,40000.0
+runs/sce_H100_holdA10/s10_4030,a10 hold,sce,s10_4030,True,350.0,b11 first,10.0,0.0,N,204-222,270.0,b7-b10 formed,2.0,core,True,b6-b12 b11-b12 b7-b11 b7-b10,80.0,0.0,0.0,True,3890.0
+runs/sce_H100_timed/s01_4001,timed,sce,s01_4001,True,4285.0,b10 first,0.0,20.0,N,289-307,3625.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,660.0,0.0,0.0,True,1150.0
+runs/sce_H100_timed/s01_4011,timed,sce,s01_4011,True,2230.0,b10 first,0.0,20.0,N,289-307,1750.0,hold-max,2.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,480.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s01_4021,timed,sce,s01_4021,True,3815.0,neither,0.0,250.0,N,289-307,2605.0,hold-max,0.0,C,False,b9-b10 b8-b9,1210.0,0.0,230.0,True,1570.0
+runs/sce_H100_timed/s02_4002,timed,sce,s02_4002,True,2725.0,b10 first,0.0,10.0,N,289-307,2700.0,hold-max,1.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,25.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s02_4012,timed,sce,s02_4012,True,1075.0,b10 first,0.0,10.0,N,289-307,815.0,hold-max,0.0,C,False,b11-b12 b9-b10 b8-b9,260.0,0.0,0.0,True,1405.0
+runs/sce_H100_timed/s02_4022,timed,sce,s02_4022,True,1830.0,b11 first,40.0,130.0,N,289-307,535.0,hold-max,5.0,U,False,b5-b6 b11-b12,1295.0,40.0,130.0,False,40000.0
+runs/sce_H100_timed/s03_4003,timed,sce,s03_4003,True,2645.0,b10 first,0.0,10.0,N,289-307,2585.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,60.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s03_4013,timed,sce,s03_4013,True,2220.0,b10 first,0.0,340.0,N,289-307,700.0,hold-max,2.0,U,False,b11-b12,1520.0,0.0,320.0,False,40000.0
+runs/sce_H100_timed/s03_4023,timed,sce,s03_4023,True,1370.0,b10 first,0.0,0.0,N,289-307,1330.0,hold-max,2.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,40.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s04_4004,timed,sce,s04_4004,False,40000.0,b10 first,0.0,35770.0,X,289-307,895.0,hold-max,0.0,C,False,b11-b12 b9-b10,,0.0,35770.0,True,960.0
+runs/sce_H100_timed/s04_4014,timed,sce,s04_4014,True,1370.0,b10 first,0.0,0.0,N,289-307,1135.0,hold-max,2.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,235.0,0.0,0.0,True,2565.0
+runs/sce_H100_timed/s04_4024,timed,sce,s04_4024,True,2160.0,b10 first,0.0,260.0,N,289-307,795.0,hold-max,0.0,U,False,b11-b12,1365.0,0.0,240.0,True,2705.0
+runs/sce_H100_timed/s05_4005,timed,sce,s05_4005,True,1450.0,b11 first,0.0,30.0,N,289-307,1040.0,hold-max,0.0,C,False,b5-b6 b11-b12 b8-b9,410.0,0.0,0.0,True,1155.0
+runs/sce_H100_timed/s05_4015,timed,sce,s05_4015,True,1745.0,b10 first,0.0,0.0,N,289-307,1580.0,hold-max,2.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,165.0,0.0,0.0,True,1080.0
+runs/sce_H100_timed/s05_4025,timed,sce,s05_4025,True,1145.0,b10 first,0.0,10.0,N,289-307,1065.0,hold-max,0.0,C,False,b11-b12 b9-b10 b8-b9,80.0,0.0,0.0,True,1720.0
+runs/sce_H100_timed/s06_4006,timed,sce,s06_4006,True,2160.0,b10 first,0.0,10.0,N,289-307,1900.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,260.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s06_4016,timed,sce,s06_4016,True,1580.0,b10 first,0.0,0.0,N,289-307,1470.0,hold-max,4.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,110.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s06_4026,timed,sce,s06_4026,True,1330.0,neither,10.0,80.0,N,289-307,540.0,hold-max,0.0,C,False,b11-b12 b9-b10 b8-b9,790.0,10.0,80.0,True,1590.0
+runs/sce_H100_timed/s07_4007,timed,sce,s07_4007,True,2720.0,b10 first,0.0,50.0,N,289-307,2280.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,440.0,0.0,0.0,True,9985.0
+runs/sce_H100_timed/s07_4017,timed,sce,s07_4017,True,2320.0,b10 first,0.0,20.0,N,289-307,2275.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,45.0,0.0,0.0,True,8645.0
+runs/sce_H100_timed/s07_4027,timed,sce,s07_4027,True,6840.0,b10 first,0.0,0.0,core,289-307,1640.0,hold-max,10.0,b7b10,True,b11-b12 b7-b10 b9-b10 b8-b9,5200.0,0.0,0.0,True,2150.0
+runs/sce_H100_timed/s08_4008,timed,sce,s08_4008,False,40000.0,b11 first,39130.0,130.0,half,289-307,345.0,hold-max,0.0,C,False,b11-b12 b9-b10,,39130.0,130.0,True,1485.0
+runs/sce_H100_timed/s08_4018,timed,sce,s08_4018,True,2945.0,b10 first,0.0,0.0,N,289-307,2715.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,230.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s08_4028,timed,sce,s08_4028,True,1695.0,b10 first,0.0,10.0,N,289-307,1670.0,hold-max,1.0,b7b10,True,b5-b6 b7-b10 b9-b10 b8-b9,25.0,0.0,0.0,False,40000.0
+runs/sce_H100_timed/s09_4009,timed,sce,s09_4009,True,2235.0,b10 first,0.0,50.0,N,289-307,835.0,hold-max,1.0,C,False,b11-b12 b9-b10 b8-b9,1400.0,0.0,30.0,True,5055.0
+runs/sce_H100_timed/s09_4019,timed,sce,s09_4019,True,14945.0,b11 first,990.0,140.0,N,289-307,1535.0,hold-max,0.0,C,False,b11-b12 b9-b10,13410.0,990.0,130.0,True,5100.0
+runs/sce_H100_timed/s09_4029,timed,sce,s09_4029,True,790.0,b10 first,0.0,10.0,N,289-307,735.0,hold-max,1.0,b7b10,True,b5-b6 b11-b12 b7-b10 b9-b10 b8-b9,55.0,0.0,0.0,True,1190.0
+runs/sce_H100_timed/s10_4010,timed,sce,s10_4010,False,40000.0,b11 first,37990.0,120.0,Xn,289-307,1020.0,hold-max,0.0,U,False,,,37990.0,110.0,True,510.0
+runs/sce_H100_timed/s10_4020,timed,sce,s10_4020,False,40000.0,b11 first,3590.0,150.0,Xn,289-307,525.0,hold-max,1.0,C,False,b11-b12 b9-b10 b8-b9,,3590.0,130.0,False,40000.0
+runs/sce_H100_timed/s10_4030,timed,sce,s10_4030,True,3880.0,b11 first,0.0,90.0,N,289-307,2265.0,hold-max,3.0,U,False,b11-b12,1615.0,0.0,60.0,True,3890.0

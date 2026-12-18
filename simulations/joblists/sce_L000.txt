@@ -1,0 +1,33 @@
+# sce folding at T 1.05, models L000; starts inputs/unfolded_starts/sce_sNN.pdb, seeds 40NN+10k, cap 80000000 steps, stop: --stop-native --stop-hold 100
+runs/sce_L000/s01_4001 1.05 4001 inputs/unfolded_starts/sce_s01.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s02_4002 1.05 4002 inputs/unfolded_starts/sce_s02.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s03_4003 1.05 4003 inputs/unfolded_starts/sce_s03.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s04_4004 1.05 4004 inputs/unfolded_starts/sce_s04.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s05_4005 1.05 4005 inputs/unfolded_starts/sce_s05.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s06_4006 1.05 4006 inputs/unfolded_starts/sce_s06.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s07_4007 1.05 4007 inputs/unfolded_starts/sce_s07.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s08_4008 1.05 4008 inputs/unfolded_starts/sce_s08.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s09_4009 1.05 4009 inputs/unfolded_starts/sce_s09.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s10_4010 1.05 4010 inputs/unfolded_starts/sce_s10.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+# sce folding at T 1.05, models L000; starts inputs/unfolded_starts/sce_sNN.pdb, seeds 40NN+10k, cap 80000000 steps, stop: --stop-native --stop-hold 100
+runs/sce_L000/s01_4011 1.05 4011 inputs/unfolded_starts/sce_s01.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s02_4012 1.05 4012 inputs/unfolded_starts/sce_s02.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s03_4013 1.05 4013 inputs/unfolded_starts/sce_s03.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s04_4014 1.05 4014 inputs/unfolded_starts/sce_s04.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s05_4015 1.05 4015 inputs/unfolded_starts/sce_s05.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s06_4016 1.05 4016 inputs/unfolded_starts/sce_s06.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s07_4017 1.05 4017 inputs/unfolded_starts/sce_s07.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s08_4018 1.05 4018 inputs/unfolded_starts/sce_s08.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s09_4019 1.05 4019 inputs/unfolded_starts/sce_s09.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s10_4020 1.05 4020 inputs/unfolded_starts/sce_s10.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+# sce folding at T 1.05, models L000; starts inputs/unfolded_starts/sce_sNN.pdb, seeds 40NN+10k, cap 80000000 steps, stop: --stop-native --stop-hold 100
+runs/sce_L000/s01_4021 1.05 4021 inputs/unfolded_starts/sce_s01.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s02_4022 1.05 4022 inputs/unfolded_starts/sce_s02.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s03_4023 1.05 4023 inputs/unfolded_starts/sce_s03.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s04_4024 1.05 4024 inputs/unfolded_starts/sce_s04.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s05_4025 1.05 4025 inputs/unfolded_starts/sce_s05.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s06_4026 1.05 4026 inputs/unfolded_starts/sce_s06.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s07_4027 1.05 4027 inputs/unfolded_starts/sce_s07.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s08_4028 1.05 4028 inputs/unfolded_starts/sce_s08.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s09_4029 1.05 4029 inputs/unfolded_starts/sce_s09.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000
+runs/sce_L000/s10_4030 1.05 4030 inputs/unfolded_starts/sce_s10.pdb 80000000 --stop-native --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/sce_L000

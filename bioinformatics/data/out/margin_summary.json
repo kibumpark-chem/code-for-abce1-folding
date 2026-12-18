@@ -1,0 +1,31 @@
+{
+ "shift_summary": {
+  "archaea vs euk_ctr86": {
+   "share_positive": 0.9753086419753086,
+   "share_p_lt_0_05": 0.9876543209876543,
+   "diff_median_range": [
+    -0.1079166666666671,
+    0.5924553571428586
+   ]
+  },
+  "euk_no_ctr86 vs euk_ctr86": {
+   "share_positive": 0.8930041152263375,
+   "share_p_lt_0_05": 0.06858710562414266,
+   "diff_median_range": [
+    -0.005416666666665293,
+    0.16062857142857068
+   ]
+  },
+  "archaea vs euk_no_ctr86": {
+   "share_positive": 0.9602194787379973,
+   "share_p_lt_0_05": 0.9451303155006858,
+   "diff_median_range": [
+    -0.1079166666666671,
+    0.494151785714287
+   ]
+  }
+ },
+ "losses_positive": 4,
+ "losses_n": 4,
+ "losses_sign_p": 0.125
+}

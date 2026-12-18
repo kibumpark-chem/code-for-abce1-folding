@@ -1,0 +1,20 @@
+# created by the demos and the workflow
+*/demo/work/
+simulations/models/
+dist/
+
+# trajectories from the Zenodo deposit, when unpacked into simulations/runs/
+simulations/runs/*/*.dcd
+simulations/runs/*/s[0-9][0-9]_*[0-9].csv
+
+# simulation by-products
+*.chk
+*.stdout
+*.out
+*.log
+nohup.out
+slurm-*.out
+
+# python
+__pycache__/
+*.pyc

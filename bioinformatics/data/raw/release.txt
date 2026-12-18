@@ -1,0 +1,3 @@
+proteomes.tsv	4162 rows	UniProt release 2026_03	(proteome_type:REFERENCE) AND ((taxonomy_id:2759) OR (taxonomy_id:2157))
+abce1.tsv	5536 rows	UniProt release 2026_03	(xref:interpro-IPR013283) AND (keyword:KW-1185) AND ((taxonomy_id:2759) OR (taxonomy_id:2157))
+ctr86.tsv	3762 rows	UniProt release 2026_03	(xref:interpro-IPR051374) AND (keyword:KW-1185)

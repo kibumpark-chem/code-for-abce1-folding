@@ -1,0 +1,1 @@
+step 80000000 time_tau 40000.0 stop 'steps' steps_per_s 16842 released at step 2100000 (hold-max)

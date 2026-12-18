@@ -1,0 +1,21 @@
+system,cond,route,runs,folded
+pab,a10 hold,b10 first,12,12
+pab,a10 hold,b11 first,16,16
+pab,a10 hold,neither,2,2
+pab,hold,b10 first,30,27
+pab,no hold,b10 first,17,17
+pab,no hold,b11 first,10,10
+pab,no hold,neither,3,3
+pab,timed,b10 first,22,20
+pab,timed,b11 first,7,7
+pab,timed,neither,1,1
+sce,a10 hold,b10 first,3,2
+sce,a10 hold,b11 first,26,20
+sce,a10 hold,neither,1,1
+sce,hold,b10 first,30,30
+sce,no hold,b10 first,7,6
+sce,no hold,b11 first,21,11
+sce,no hold,neither,2,2
+sce,timed,b10 first,21,20
+sce,timed,b11 first,7,4
+sce,timed,neither,2,2

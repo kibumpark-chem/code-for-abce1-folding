@@ -1,0 +1,30 @@
+{
+ "model": "inputs/smog2/sce_nbd1_CA",
+ "start": null,
+ "temperature": 1.6,
+ "steps": 10000000,
+ "dt": 0.0005,
+ "gamma": 1.0,
+ "cutoff": 1.1,
+ "seed": 108,
+ "report_every": 10000,
+ "traj_every": 50000,
+ "chk_every": 2000000,
+ "q_ratio": 1.2,
+ "stop_q_below": 0.15,
+ "stop_q_above": null,
+ "stop_hold": 100,
+ "platform": "CUDA",
+ "threads": 1,
+ "resume": true,
+ "out": "runs/unfolding/sce_s08",
+ "openmm": "8.3.1",
+ "n_atoms": 230,
+ "n_contacts": 722,
+ "platform_used": "CUDA",
+ "_original_paths": {
+  "model": "01_model/sce_nbd1_CA",
+  "start": null,
+  "out": "03_unfold/s08/unfold"
+ }
+}

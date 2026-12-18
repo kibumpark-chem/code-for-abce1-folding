@@ -1,0 +1,13 @@
+stats.py (contrasts, bootstrap, mixed model, robustness, lineage-wide losses)
+  PASS  stats.py: margin_components.tsv equals the shipped one
+  PASS  stats.py: margin_losses.tsv equals the shipped one
+  PASS  stats.py: margin_robustness.tsv equals the shipped one
+  PASS  stats.py: margin_shift_contrasts.tsv equals the shipped one
+  PASS  stats.py: margin_stats.tsv equals the shipped one
+  PASS  stats.py: margin_summary.json equals the shipped one
+  PASS  stats.py: margin_units.tsv equals the shipped one
+             unit           g1           g2  n1   n2  median1  median2  diff_median  hl_shift  boot_lo  boot_hi   mw_p  mixed_
+            genus      archaea    euk_ctr86 165 1202   0.4315  -0.0535       0.4850    0.4208   0.2967   0.6256 0.0000        
+            genus euk_no_ctr86    euk_ctr86  47 1202   0.0513  -0.0535       0.1048    0.0157  -0.1986   0.3270 0.1098        
+            genus      archaea euk_no_ctr86 165   47   0.4315   0.0513       0.3802    0.3765   0.2070   0.5983 0.0000        
+demo: 7 passed, 0 failed, 30 s

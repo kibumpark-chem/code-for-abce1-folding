@@ -1,0 +1,7 @@
+# pab hydrophobic model (H100): temperature scan from the native, 1e4 tau (2e7 steps) at T 1.15-1.30, 5e3 tau at 1.35 and 1.45; stop once Q < 0.2 for 100 reports (500 tau)
+runs/temperature_scan/pab_H100_T1.15 1.15 501 native 20000000 --stop-q-below 0.2 --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/pab_H100
+runs/temperature_scan/pab_H100_T1.20 1.20 501 native 20000000 --stop-q-below 0.2 --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/pab_H100
+runs/temperature_scan/pab_H100_T1.25 1.25 501 native 20000000 --stop-q-below 0.2 --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/pab_H100
+runs/temperature_scan/pab_H100_T1.30 1.30 501 native 20000000 --stop-q-below 0.2 --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/pab_H100
+runs/temperature_scan/pab_H100_T1.35 1.35 501 native 10000000 --stop-q-below 0.2 --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/pab_H100
+runs/temperature_scan/pab_H100_T1.45 1.45 501 native 10000000 --stop-q-below 0.2 --stop-hold 100 --report-every 10000 --traj-every 20000 --model models/pab_H100

@@ -1,0 +1,13 @@
+# <out prefix> <T> <seed> <start> <max steps> [extra run_unfolding.py args]   (RUNNER=scripts/run_unfolding.py)
+# sce NBD1: high-T unfolding of the default SMOG 2 C-alpha model, T 1.60; stop once Q < 0.15 for 100 reports x 1e4 steps (500 tau).
+# The last frame of each run (runs/unfolding/sce_sNN_final.pdb) is inputs/unfolded_starts/sce_sNN.pdb.
+runs/unfolding/sce_s01 1.60 101 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s02 1.60 102 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s03 1.60 103 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s04 1.60 104 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s05 1.60 105 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s06 1.60 106 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s07 1.60 107 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s08 1.60 108 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s09 1.60 109 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA
+runs/unfolding/sce_s10 1.60 110 native 10000000 --stop-q-below 0.15 --stop-hold 100 --report-every 10000 --traj-every 50000 --model inputs/smog2/sce_nbd1_CA

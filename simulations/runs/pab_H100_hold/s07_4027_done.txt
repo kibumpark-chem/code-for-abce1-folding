@@ -1,0 +1,1 @@
+step 4980000 time_tau 2490.0 stop 'native state for 100 reports' steps_per_s 7839 released at step 3920000 (b7-b10 formed)

@@ -1,0 +1,1 @@
+step 1040000 time_tau 520.0 stop 'Q past threshold for 100 reports' steps_per_s 11909

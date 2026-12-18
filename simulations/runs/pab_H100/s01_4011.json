@@ -1,0 +1,32 @@
+{
+ "model": "models/pab_H100",
+ "start": "inputs/unfolded_starts/pab_s01.pdb",
+ "temperature": 1.05,
+ "steps": 80000000,
+ "dt": 0.0005,
+ "gamma": 1.0,
+ "cutoff": 1.1,
+ "seed": 4011,
+ "report_every": 10000,
+ "traj_every": 20000,
+ "chk_every": 2000000,
+ "q_ratio": 1.2,
+ "stop_q_below": null,
+ "stop_q_above": null,
+ "stop_native": true,
+ "stop_hold": 100,
+ "platform": "CUDA",
+ "threads": 1,
+ "resume": true,
+ "out": "runs/pab_H100/s01_4011",
+ "openmm": "8.3.1",
+ "n_atoms": 223,
+ "n_contacts": 690,
+ "n_nonnative": 4793,
+ "platform_used": "CUDA",
+ "_original_paths": {
+  "model": "09_nonnative_full/01_model/pab_H100",
+  "start": "03_unfold/pab/s01/unfold_final.pdb",
+  "out": "09_nonnative_full/04_fold/pab_H100/T1.05/s01_4011/fold"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "model": "models/sce_H100",
+ "start": null,
+ "temperature": 1.3,
+ "steps": 20000000,
+ "dt": 0.0005,
+ "gamma": 1.0,
+ "cutoff": 1.1,
+ "seed": 501,
+ "report_every": 10000,
+ "traj_every": 20000,
+ "chk_every": 2000000,
+ "q_ratio": 1.2,
+ "stop_q_below": 0.2,
+ "stop_q_above": null,
+ "stop_native": false,
+ "stop_hold": 100,
+ "platform": "CUDA",
+ "threads": 1,
+ "resume": true,
+ "out": "runs/temperature_scan/sce_H100_T1.30",
+ "openmm": "8.3.1",
+ "n_atoms": 230,
+ "n_contacts": 722,
+ "n_nonnative": 4450,
+ "platform_used": "CUDA",
+ "_original_paths": {
+  "model": "09_nonnative_full/01_model/sce_H100",
+  "start": null,
+  "out": "09_nonnative_full/02_tscan/sce_H100/T1.30/run"
+ }
+}

@@ -1,0 +1,1 @@
+step 2880000 time_tau 1440.0 stop 'native state for 100 reports' steps_per_s 4429

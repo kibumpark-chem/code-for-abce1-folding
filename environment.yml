@@ -1,0 +1,22 @@
+# One environment for both parts of the repository. The versions are those used for the paper.
+#   conda env create -f environment.yml && conda activate abce1-folding
+# simulations/ needs OpenMM, OpenSMOG and mdtraj (conda-forge's openmm includes the CUDA platform, used with
+# --platform CUDA on a GPU). bioinformatics/ needs statsmodels and MMseqs2 (prepare.py); MAFFT and DIAMOND only to
+# rebuild the alignment and the Ctr86 search from new downloads.
+name: abce1-folding
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.10
+  - numpy=2.2.6
+  - pandas=2.3.3
+  - scipy=1.15.2
+  - openmm=8.3.1
+  - opensmog=1.2
+  - mdtraj=1.10.3
+  - statsmodels=0.14.5
+  - mafft=7.525
+  - mmseqs2=18.8cc5c
+  - diamond=2.1.13

@@ -1,0 +1,295 @@
+{
+ "separations": {
+  "sce β7–β10": [
+   163,
+   172,
+   169.0
+  ],
+  "sce β7–β11": [
+   180,
+   192,
+   184.0
+  ],
+  "sce β10–β11": [
+   13,
+   24,
+   NaN
+  ],
+  "pab β7–β10": [
+   157,
+   165,
+   162.0
+  ],
+  "pab β7–β11": [
+   174,
+   185,
+   177.0
+  ],
+  "pab β10–β11": [
+   13,
+   24,
+   NaN
+  ]
+ },
+ "smog_hydrophobic": {
+  "sce no hold folded": "19/30",
+  "sce no hold median": 5055.0,
+  "pab no hold folded": "30/30",
+  "pab no hold median": 1420.0,
+  "sce hold folded": "30/30",
+  "sce hold median": 1885.0,
+  "pab hold folded": "27/30",
+  "pab hold median": 1630.0,
+  "sce timed folded": "26/30",
+  "sce timed median": 2235.0,
+  "pab timed folded": "28/30",
+  "pab timed median": 2725.0,
+  "sce a10 hold folded": "23/30",
+  "sce a10 hold median": 5510.0,
+  "pab a10 hold folded": "30/30",
+  "pab a10 hold median": 5375.0,
+  "no hold Rli1 vs Pa log-rank": 0.00012966672848038093,
+  "no hold Rli1 vs Pa Fisher": 0.0003188052525640555,
+  "no hold end states": {
+   "pab N": 23,
+   "pab core": 7,
+   "sce N": 19,
+   "sce Xn": 4,
+   "sce half": 7
+  },
+  "Fisher: Rli1 failing runs (all, β7 on β11 at the end) vs 0 of 30": 0.0003188052525640556,
+  "Fisher: Rli1 runs ending half zipped vs 0 of 30": 0.010542535074203226,
+  "sce hold vs no hold Fisher": 0.0003188052525640555,
+  "sce hold vs no hold log-rank": 7.020869969998109e-05,
+  "sce hold release median": 1400.0,
+  "pab hold vs no hold Fisher": 0.23728813559322037,
+  "pab hold vs no hold log-rank": 0.2313406159798705,
+  "pab hold release median": 1325.0,
+  "sce a10 hold vs hold Fisher": 0.010542535074203227,
+  "sce a10 hold vs hold log-rank": 2.429484949517131e-05,
+  "sce timed vs hold Fisher": 0.11239964317573597,
+  "sce timed vs hold log-rank": 0.004713591046932698,
+  "routes": {
+   "pab a10 hold b10 first": "12/12",
+   "pab a10 hold b11 first": "16/16",
+   "pab a10 hold neither": "2/2",
+   "pab hold b10 first": "27/30",
+   "pab no hold b10 first": "17/17",
+   "pab no hold b11 first": "10/10",
+   "pab no hold neither": "3/3",
+   "pab timed b10 first": "20/22",
+   "pab timed b11 first": "7/7",
+   "pab timed neither": "1/1",
+   "sce a10 hold b10 first": "2/3",
+   "sce a10 hold b11 first": "20/26",
+   "sce a10 hold neither": "1/1",
+   "sce hold b10 first": "30/30",
+   "sce no hold b10 first": "6/7",
+   "sce no hold b11 first": "11/21",
+   "sce no hold neither": "2/2",
+   "sce timed b10 first": "20/21",
+   "sce timed b11 first": "4/7",
+   "sce timed neither": "2/2"
+  },
+  "β7 on β11 first (of runs with either first), Rli1 vs Pa, Fisher": 0.0066271662993402335,
+  "folded after β11 first, Rli1 vs Pa, Fisher": 0.01176891815765927,
+  "timed split": {
+   "pab b7b10 at release=False": {
+    "runs": 14,
+    "folded": 12,
+    "Xn_half_after": 9
+   },
+   "pab b7b10 at release=True": {
+    "runs": 16,
+    "folded": 16,
+    "Xn_half_after": 1
+   },
+   "sce b7b10 at release=False": {
+    "runs": 15,
+    "folded": 11,
+    "Xn_half_after": 6
+   },
+   "sce b7b10 at release=True": {
+    "runs": 15,
+    "folded": 15,
+    "Xn_half_after": 0
+   }
+  }
+ },
+ "half dwell": {
+  "sce_mean_all_runs": 5674.0,
+  "pab_mean_all_runs": 26.666666666666668,
+  "sce_runs": 19,
+  "pab_runs": 10,
+  "mannwhitney_all_runs": 0.0019432190510018266,
+  "mannwhitney_visiting_runs": 0.006089668646892505
+ },
+ "pairing order": {
+  "H100 pab": {
+   "median_Q_form": {
+    "b11-b12": 0.327,
+    "b5-b6": 0.392,
+    "b6-b12": 0.847,
+    "b7-b10": 0.73,
+    "b7-b11": 0.772,
+    "b8-b9": 0.601,
+    "b9-b10": 0.38
+   },
+   "n_formed": {
+    "b11-b12": 30,
+    "b5-b6": 30,
+    "b6-b12": 30,
+    "b7-b10": 30,
+    "b7-b11": 30,
+    "b8-b9": 28,
+    "b9-b10": 30
+   },
+   "median_dt_before_folding": {
+    "b11-b12": -1177.5,
+    "b5-b6": -1335.0,
+    "b6-b12": -127.5,
+    "b7-b10": -122.5,
+    "b7-b11": -92.5,
+    "b8-b9": -340.0,
+    "b9-b10": -1120.0
+   },
+   "n_folded": 30,
+   "b7b10_after_b9b10": [
+    29,
+    30
+   ]
+  },
+  "H100 sce": {
+   "median_Q_form": {
+    "b11-b12": 0.266,
+    "b5-b6": 0.882,
+    "b6-b12": 0.72,
+    "b7-b10": 0.745,
+    "b7-b11": 0.677,
+    "b8-b9": 0.555,
+    "b9-b10": 0.342
+   },
+   "n_formed": {
+    "b11-b12": 30,
+    "b5-b6": 30,
+    "b6-b12": 30,
+    "b7-b10": 23,
+    "b7-b11": 30,
+    "b8-b9": 30,
+    "b9-b10": 30
+   },
+   "median_dt_before_folding": {
+    "b11-b12": -1580.0,
+    "b5-b6": -185.0,
+    "b6-b12": -445.0,
+    "b7-b10": -410.0,
+    "b7-b11": -435.0,
+    "b8-b9": -620.0,
+    "b9-b10": -1355.0
+   },
+   "n_folded": 19,
+   "b7b10_after_b9b10": [
+    23,
+    23
+   ]
+  },
+  "L000 pab": {
+   "median_Q_form": {
+    "b11-b12": 0.265,
+    "b5-b6": 0.42,
+    "b6-b12": 0.901,
+    "b7-b10": 0.739,
+    "b7-b11": 0.814,
+    "b8-b9": 0.565,
+    "b9-b10": 0.472
+   },
+   "n_formed": {
+    "b11-b12": 30,
+    "b5-b6": 30,
+    "b6-b12": 30,
+    "b7-b10": 28,
+    "b7-b11": 30,
+    "b8-b9": 30,
+    "b9-b10": 30
+   },
+   "median_dt_before_folding": {
+    "b11-b12": -1192.5,
+    "b5-b6": -937.5,
+    "b6-b12": -5.0,
+    "b7-b10": -42.5,
+    "b7-b11": -17.5,
+    "b8-b9": -442.5,
+    "b9-b10": -852.5
+   },
+   "n_folded": 28,
+   "b7b10_after_b9b10": [
+    26,
+    28
+   ]
+  },
+  "L000 sce": {
+   "median_Q_form": {
+    "b11-b12": 0.228,
+    "b5-b6": 0.927,
+    "b6-b12": 0.884,
+    "b7-b10": 0.733,
+    "b7-b11": 0.79,
+    "b8-b9": 0.537,
+    "b9-b10": 0.493
+   },
+   "n_formed": {
+    "b11-b12": 30,
+    "b5-b6": 29,
+    "b6-b12": 30,
+    "b7-b10": 26,
+    "b7-b11": 30,
+    "b8-b9": 30,
+    "b9-b10": 30
+   },
+   "median_dt_before_folding": {
+    "b11-b12": -1645.0,
+    "b5-b6": -5.0,
+    "b6-b12": -50.0,
+    "b7-b10": -75.0,
+    "b7-b11": -65.0,
+    "b8-b9": -610.0,
+    "b9-b10": -925.0
+   },
+   "n_folded": 25,
+   "b7b10_after_b9b10": [
+    22,
+    26
+   ]
+  }
+ },
+ "register pairs": {
+  "half": {
+   "frames": 4596,
+   "share": {
+    "β7–β10 register 105-274": 0.00609225,
+    "β7–β10 register 105-275": 0.00718016,
+    "β7–β10 register 106-275": 0.0119669,
+    "β7–β10 register 107-276": 0.825283,
+    "β7–β10 register 107-277": 0.754569,
+    "β7–β10 register 108-277": 0.991297,
+    "non-native 106-284": 0.697563,
+    "non-native 105-291": 0.400566,
+    "non-native 275-290": 0.444517
+   }
+  },
+  "N": {
+   "frames": 932,
+   "share": {
+    "β7–β10 register 105-274": 0.957082,
+    "β7–β10 register 105-275": 0.980687,
+    "β7–β10 register 106-275": 1.0,
+    "β7–β10 register 107-276": 0.995708,
+    "β7–β10 register 107-277": 0.954936,
+    "β7–β10 register 108-277": 0.986052,
+    "non-native 106-284": 0.0,
+    "non-native 105-291": 0.0,
+    "non-native 275-290": 0.0450644
+   }
+  }
+ }
+}
